@@ -1,0 +1,29 @@
+{
+  "name": "discord-invoice-bot",
+  "version": "1.0.0",
+  "description": "Discord bot that creates Stripe invoices using natural language",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "db:migrate": "node -r dotenv/config scripts/migrate.js",
+    "register-commands": "tsx scripts/register-commands.ts"
+  },
+  "keywords": ["discord", "stripe", "invoices", "ai"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "@anthropic-ai/sdk": "^0.30.0",
+    "stripe": "^14.0.0",
+    "pg": "^8.11.3",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@types/pg": "^8.10.9",
+    "typescript": "^5.3.3",
+    "tsx": "^4.7.0"
+  }
+}
