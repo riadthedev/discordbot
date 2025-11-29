@@ -115,7 +115,7 @@ export async function handleInvoiceFlow(
 
         // In a full implementation, we would continue the flow here
         // For now, we'll let the user know to re-run the invoice command
-        await message.channel.send('Please run your invoice command again to continue.');
+        await message.reply('Please run your invoice command again to continue.');
       } catch (error) {
         console.error('Error creating customer:', error);
         await message.reply({

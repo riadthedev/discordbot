@@ -129,7 +129,7 @@ export async function handleSetupFlow(message: Message, user: User): Promise<voi
           console.error('Failed to delete message with API key:', error);
         }
 
-        await message.channel.send({
+        await message.reply({
           embeds: [
             createSuccessEmbed(
               '✅ Setup Complete!',
